@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #172554;
+    line-height: 1.6;
+}
+
+.header {
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+.header h1 {
+    font-size: 38px;
+    color: #142b59;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.pricing-section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 20px 60px;
+}
+
+.billing-toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.billing-toggle button {
+    padding: 12px 25px;
+    border: 2px solid #1d4ed8;
+    background: white;
+    color: #1d4ed8;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.billing-toggle button.active {
+    background: #1d4ed8;
+    color: white;
+}
+
+.billing-toggle button:hover {
+    background: #1e40af;
+    color: white;
+}
+
+.discount {
+    background: #dcfce7;
+    color: #166534;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: center;
+}
+
+.card {
+    position: relative;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+}
+
+.card h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+    color: #142b59;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.price {
+    margin-bottom: 25px;
+    color: #1d4ed8;
+}
+
+.currency {
+    font-size: 22px;
+    vertical-align: top;
+}
+
+.amount {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.unit {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.card li {
+    padding: 11px 0;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 15px;
+}
+
+.plan-button {
+    display: block;
+    text-decoration: none;
+    background: #1d4ed8;
+    color: white;
+    padding: 13px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.plan-button:hover {
+    background: #142b59;
+}
+
+.popular {
+    border: 3px solid #1d4ed8;
+    transform: scale(1.04);
+}
+
+.popular:hover {
+    transform: translateY(-6px) scale(1.04);
+}
+
+.popular .plan-button {
+    background: #142b59;
+}
+
+.ribbon {
+    position: absolute;
+    top: 18px;
+    right: -35px;
+    width: 145px;
+    padding: 7px;
+    background: #92400e;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    transform: rotate(35deg);
+}
+
+.best-value {
+    border-top: 4px solid #16a34a;
+}
+
+.contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    color: #64748b;
+}
+
+footer {
+    background: #142b59;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 800px) {
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .popular,
+    .popular:hover {
+        transform: none;
+    }
+
+    .popular {
+        order: -1;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 400px) {
+    .billing-toggle {
+        gap: 7px;
+    }
+
+    .billing-toggle button {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .discount {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+
+    .card:hover,
+    .popular:hover {
+        transform: none;
+    }
+}
